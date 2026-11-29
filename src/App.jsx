@@ -53,7 +53,7 @@ const ORD = [
   { id: 'AB1003', name: 'Rahul Varma', phone: '9995551234', email: 'rahul@example.com', addr: 'Bengaluru, Karnataka', items: [{ name: "Men's Silk Kurta", qty: 1, price: 1990 }], total: 1990, status: 'Pending', date: '2026-11-24' }
 ]
 const STATUS = ['Pending', 'Confirmed', 'Shipped', 'Delivered', 'Cancelled']
-const PHONE = '+91 98765 43210', WA = 'https://wa.me/919876543210', MAIL = 'hello@ananyaboutique.in', ADDR = 'MG Road, Ernakulam, Kochi, Kerala 682016'
+const PHONE = '+91 98765 43210', WA = 'https://wa.me/917708072572', MAIL = 'kainovexoffic@gmail.com', ADDR = 'Tiruchendur,Tamilnadu - 628209'
 const inp = 'w-full border border-gold/40 bg-white rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-gold'
 const btn = 'inline-flex items-center justify-center gap-2 bg-maroon text-cream px-6 py-3 rounded-full hover:bg-gold hover:text-maroon transition duration-300 font-medium disabled:opacity-40 disabled:pointer-events-none'
 
